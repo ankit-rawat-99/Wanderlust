@@ -84,6 +84,10 @@ body {
     border-radius: 1rem !important;
     width: 100% !important;
     object-fit: cover !important;
+    transition: transform 0.3s ease; /* Add transition for smooth animation */
+}
+.listing-card:hover .card-img-top {
+    transform: scale(1.05); /* Zoom in effect on hover */
 }
 .card-body{
     padding: 0 !important;
